@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <resources>
+            <color name="colorPrimary">#3F51B5</color> <!-- Indigo -->
+            <color name="colorPrimaryDark">#303F9F</color>
+            <color name="colorAccent">#FF4081</color> <!-- Pink -->
+            <color name="x_color">#2196F3</color> <!-- Blue for X -->
+            <color name="o_color">#F44336</color> <!-- Red for O -->
+            <color name="draw_color">#4CAF50</color> <!-- Green for Draw -->
+            <color name="background">#FAFAFA</color>
+        </resources>

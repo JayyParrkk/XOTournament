@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:gravity="center">
+
+    <!-- Scores et numéro de partie -->
+    <TextView
+        android:id="@+id/tv_game_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Partie 1 / 5"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="30dp">
+
+        <TextView
+            android:id="@+id/tv_score_x"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X : 0"
+            android:textSize="22sp"
+            android:textColor="#2196F3"
+            android:layout_marginEnd="40dp"/>
+
+        <TextView
+            android:id="@+id/tv_score_o"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="O : 0"
+            android:textSize="22sp"
+            android:textColor="#F44336"
+            android:layout_marginEnd="40dp"/>
+
+        <TextView
+            android:id="@+id/tv_draws"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nulle : 0"
+            android:textSize="22sp"
+            android:textColor="#4CAF50"/>
+    </LinearLayout>
+
+    <!-- LA GRILLE PARFAITE -->
+    <ImageView
+        android:id="@+id/iv_board"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:src="@drawable/tictactoe_board"
+        android:scaleType="fitCenter"/>
+
+    <!-- Les 9 zones cliquables invisibles par-dessus -->
+    <GridLayout
+        android:id="@+id/grid_board"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_marginTop="-320dp"
+        android:columnCount="3"
+        android:rowCount="3"/>
+
+</LinearLayout>

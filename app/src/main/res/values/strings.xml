@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">XO Tournament</string>
+    //    <string name="play">Play</string>
+    //    <string name="rules">Principle du jeu</string>
+    //    <string name="choose_symbol">Choose your symbol</string>
+    //    <string name="x">X</string>
+    //    <string name="o">O</string>
+    //    <string name="num_games">Number of games</string>
+    //    <string name="retrieve_scores">Retrouver les scores du dernier tournoi</string>
+    //    <string name="no_tournament">Aucun tournoi sauvegardé</string>
+    //    <string name="game_rules_title">Principe du jeu X-O</string>
+    //    <string name="game_rules">Le jeu X-O se joue sur une grille de 3 × 3 cases, où deux joueurs s’affrontent : l’un choisit le symbole X et l’autre le symbole O. À tour de rôle, chaque joueur place son symbole dans une case vide. Une partie se termine lorsqu’un joueur aligne trois symboles identiques sur une ligne, une colonne ou une diagonale, ou lorsque toutes les cases sont remplies sans qu’aucun joueur n’ait gagné, ce qui entraîne une partie nulle.</string>
+    //    <string name="game_number">Partie %1$d / %2$d</string>
+    //    <string name="score_x">Score X: %1$d</string>
+    //    <string name="score_o">Score O: %1$d</string>
+    //    <string name="draws">Nulles: %1$d</string>
+    //    <string name="winner_x">Victoire du joueur X</string>
+    //    <string name="winner_o">Victoire du joueur O</string>
+    //    <string name="tie">Egalité</string>
+    //    <string name="save">Sauvegarder le tournoi</string>
+    //    <string name="back_home">Revenir à l’accueil</string>
+    //    <string name="last_tournament">Dernier Tournoi:\nScore X: %1$d\nScore O: %2$d\nNulles: %3$d\nTotal Parties: %4$d\nVainqueur: %5$s</string></resources>
